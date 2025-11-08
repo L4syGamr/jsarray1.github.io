@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Ejercicio 1 - Recorrer Array</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Ejercicio 1 - Recorrer el Array</h1>
+  <main>
+    <p>Array: [15, 8, 23, 42, 7, 99, 14, 33, 50, 61]</p>
+	<button type="send" onclick="Myfunction()">Enviar </button>
+    <div class="output" id="resultado"> </div>
+  </main>
+  <script>
+	let button = Document.getElementById("sendbutton");
+	function Myfunction() {
+    const arr = [15, 8, 23, 42, 7, 99, 14, 33, 50, 61];
+    let texto = "Recorrido con FOR:\n";
+    for (let i = 0; i < arr.length; i++) texto += `Índice ${i}: ${arr[i]}\n`;
+    texto += "\nRecorrido con WHILE:\n";
+    let j = 0;
+    while (j < arr.length) texto += `Índice ${j}: ${arr[j]}\n`, j++;
+    document.getElementById("resultado").textContent = texto;}
+  </script>
+</body>
+</html>
